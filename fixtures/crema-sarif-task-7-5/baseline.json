@@ -1,5 +1,12 @@
 {
   "version": 1,
   "fingerprintVersion": 1,
-  "entries": {}
+  "entries": {
+    "9b01caf52b86de54606a4cce67da9065847adcb5057aee5989d04fd61c481b1e": {
+      "ruleId": "audit/placeholder",
+      "ruleSignature": "24c55b3d0e1c48b9a51c7ae303676d96da2b465b4097d17d77d1f4d26a3b4ec9",
+      "message": "an occurrence lies in `not_in` entry `fixtures/crema-sarif-task-7-5/example.md`",
+      "path": "fixtures/crema-sarif-task-7-5/example.md"
+    }
+  }
 }
