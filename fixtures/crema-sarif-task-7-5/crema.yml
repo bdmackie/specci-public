@@ -1,0 +1,12 @@
+version: 4
+kit: ['-*', ':doc']
+verify:
+  settings:
+    timeout_seconds: 30
+  suites:
+    fixture:
+      roots: [markdown:main]
+      checks:
+        audit:
+          audit: fixtures/crema-sarif-task-7-5/audit.yml
+          duty: light
