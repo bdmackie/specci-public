@@ -2,4 +2,4 @@
 
 
 
-CREMA_SARIF_TEST_PLACEHOLDER
+The document is ready.
