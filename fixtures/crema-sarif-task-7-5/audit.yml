@@ -1,6 +1,6 @@
 version: 1
 rules:
-  placeholder:
+  placeholder-rerun:
     why: This synthetic fixture detects a placeholder phrase for the SARIF lifecycle test.
     phrase: CREMA_SARIF_TEST_PLACEHOLDER
     not_in: [fixtures/crema-sarif-task-7-5/example.md]

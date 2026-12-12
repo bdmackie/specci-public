@@ -1,5 +1,3 @@
 # Synthetic Crema SARIF fixture
 
-
-
-The document is ready.
+CREMA_SARIF_TEST_PLACEHOLDER
